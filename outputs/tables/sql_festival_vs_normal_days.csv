@@ -1,0 +1,5 @@
+period,days,avg_daily_return_pct,pct_up_days
+Normal days,3560,0.045,53.2
+Wedding season (Nov-Feb),1710,0.096,53.3
+Dhanteras,118,0.065,55.1
+Akshaya Tritiya,88,0.012,47.7

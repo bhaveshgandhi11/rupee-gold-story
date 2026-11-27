@@ -1,0 +1,415 @@
+{
+  "ch1": {
+    "full_period": {
+      "start": "2005-01-03",
+      "end": "2026-11-27",
+      "years": 21.9,
+      "gold_usd_start": 428.70001220703125,
+      "gold_usd_end": 3688.199951171875,
+      "usdinr_start": 43.41600036621094,
+      "usdinr_end": 92.85749816894531,
+      "gold_inr_10g_start": 5984.038378299593,
+      "gold_inr_10g_end": 110108.91882435682,
+      "total_return_usd_pct": 760.3218675418977,
+      "total_return_inr_pct": 1740.0436605429168,
+      "cagr_usd_pct": 10.327502089891949,
+      "cagr_inr_pct": 14.22515331861356,
+      "rupee_share_of_return_pct": 26.103717877823435
+    },
+    "last_10_years": {
+      "start": "2016-11-28",
+      "end": "2026-11-27",
+      "years": 10.0,
+      "gold_usd_start": 1190.5999755859375,
+      "gold_usd_end": 3688.199951171875,
+      "usdinr_start": 68.50849914550781,
+      "usdinr_end": 92.85749816894531,
+      "gold_inr_10g_start": 26224.147845127984,
+      "gold_inr_10g_end": 110108.91882435682,
+      "total_return_usd_pct": 209.77658548638706,
+      "total_return_inr_pct": 319.87606031901333,
+      "cagr_usd_pct": 11.976021606957655,
+      "cagr_inr_pct": 15.435054430769934,
+      "rupee_share_of_return_pct": 21.195321785436743
+    },
+    "best_year_inr": {
+      "year": 2025,
+      "return_pct": 72.0
+    },
+    "worst_year_inr": {
+      "year": 2013,
+      "return_pct": -19.03
+    },
+    "years_rupee_cushioned_losses": [
+      2013,
+      2014,
+      2015,
+      2018,
+      2021,
+      2022,
+      2026
+    ],
+    "years_gold_up_in_inr_pct": 80.95238095238095,
+    "years_gold_up_in_usd_pct": 66.66666666666666
+  },
+  "ch2": {
+    "price_source": "Gold BeES ETF (NSE) calibrated to grams per unit",
+    "etf_annual_drift_pct": -1.1159270575918505,
+    "latest_date": "2026-11-27",
+    "latest_premium_pct": 1.4956490638496245,
+    "latest_landed_price_10g": 126625.25664801033,
+    "deepest_discount_pct": -7.681266254432861,
+    "deepest_discount_date": "2020-03-24",
+    "highest_premium_pct": 12.23288024089262,
+    "highest_premium_date": "2013-12-04",
+    "avg_pass_through_pct": 101.38600000000001,
+    "passthrough_events": [
+      {
+        "effective_date": "2012-01-17",
+        "label": "Jan 2012: 1% to 2%",
+        "old_duty_pct": 1.0,
+        "new_duty_pct": 2.0,
+        "expected_price_change_pct": 0.99,
+        "actual_price_change_pct": 0.87,
+        "pass_through_pct": 87.67,
+        "premium_20d_before_pct": 0.11,
+        "premium_60d_after_pct": -0.58
+      },
+      {
+        "effective_date": "2012-03-17",
+        "label": "Mar 2012: 2% to 4%",
+        "old_duty_pct": 2.0,
+        "new_duty_pct": 4.0,
+        "expected_price_change_pct": 1.96,
+        "actual_price_change_pct": 0.63,
+        "pass_through_pct": 32.18,
+        "premium_20d_before_pct": -0.14,
+        "premium_60d_after_pct": -0.34
+      },
+      {
+        "effective_date": "2013-01-21",
+        "label": "Jan 2013: 4% to 6%",
+        "old_duty_pct": 4.0,
+        "new_duty_pct": 6.0,
+        "expected_price_change_pct": 1.92,
+        "actual_price_change_pct": 3.21,
+        "pass_through_pct": 165.76,
+        "premium_20d_before_pct": -0.27,
+        "premium_60d_after_pct": 0.35
+      },
+      {
+        "effective_date": "2013-06-05",
+        "label": "Jun 2013: 6% to 8%",
+        "old_duty_pct": 6.0,
+        "new_duty_pct": 8.0,
+        "expected_price_change_pct": 1.89,
+        "actual_price_change_pct": 4.61,
+        "pass_through_pct": 240.97,
+        "premium_20d_before_pct": 0.16,
+        "premium_60d_after_pct": 0.4
+      },
+      {
+        "effective_date": "2013-08-13",
+        "label": "Aug 2013: 8% to 10%",
+        "old_duty_pct": 8.0,
+        "new_duty_pct": 10.0,
+        "expected_price_change_pct": 1.85,
+        "actual_price_change_pct": 0.51,
+        "pass_through_pct": 27.55,
+        "premium_20d_before_pct": 0.48,
+        "premium_60d_after_pct": 1.44
+      },
+      {
+        "effective_date": "2019-07-06",
+        "label": "Jul 2019: 10% to 12.875%",
+        "old_duty_pct": 10.0,
+        "new_duty_pct": 12.88,
+        "expected_price_change_pct": 2.61,
+        "actual_price_change_pct": 3.08,
+        "pass_through_pct": 117.41,
+        "premium_20d_before_pct": -1.81,
+        "premium_60d_after_pct": -3.52
+      },
+      {
+        "effective_date": "2021-02-02",
+        "label": "Feb 2021: 12.875% to 10.75%",
+        "old_duty_pct": 12.88,
+        "new_duty_pct": 10.75,
+        "expected_price_change_pct": -1.88,
+        "actual_price_change_pct": -1.31,
+        "pass_through_pct": 69.23,
+        "premium_20d_before_pct": 0.79,
+        "premium_60d_after_pct": 0.81
+      },
+      {
+        "effective_date": "2022-07-01",
+        "label": "Jul 2022: 10.75% to 15%",
+        "old_duty_pct": 10.75,
+        "new_duty_pct": 15.0,
+        "expected_price_change_pct": 3.84,
+        "actual_price_change_pct": 3.7,
+        "pass_through_pct": 96.41,
+        "premium_20d_before_pct": 0.44,
+        "premium_60d_after_pct": 0.29
+      },
+      {
+        "effective_date": "2024-07-24",
+        "label": "Jul 2024: 15% to 6%",
+        "old_duty_pct": 15.0,
+        "new_duty_pct": 6.0,
+        "expected_price_change_pct": -7.83,
+        "actual_price_change_pct": -6.7,
+        "pass_through_pct": 85.09,
+        "premium_20d_before_pct": 0.03,
+        "premium_60d_after_pct": 0.26
+      },
+      {
+        "effective_date": "2026-05-13",
+        "label": "May 2026: 6% to 15%",
+        "old_duty_pct": 6.0,
+        "new_duty_pct": 15.0,
+        "expected_price_change_pct": 8.49,
+        "actual_price_change_pct": 7.75,
+        "pass_through_pct": 91.59,
+        "premium_20d_before_pct": 0.19,
+        "premium_60d_after_pct": -0.6
+      }
+    ],
+    "festival": {
+      "Akshaya Tritiya": {
+        "years": 15,
+        "avg_uplift_pp": 0.7862666666666668,
+        "years_with_uplift_pct": 66.66666666666666,
+        "t_stat": 2.1250894361672428,
+        "p_value": 0.051864654740163024
+      },
+      "Dhanteras": {
+        "years": 15,
+        "avg_uplift_pp": 1.0882666666666667,
+        "years_with_uplift_pct": 73.33333333333333,
+        "t_stat": 2.3713677097227808,
+        "p_value": 0.032606581602606315
+      }
+    },
+    "most_expensive_month": 11,
+    "cheapest_month": 8,
+    "month_profile_pp": {
+      "1": 0.15239499781820331,
+      "2": -0.05150892011694412,
+      "3": -0.27302987938826734,
+      "4": 0.14005366991513674,
+      "5": 0.27403699291172023,
+      "6": -0.3025683809655393,
+      "7": -0.30021052996647074,
+      "8": -0.7318829444152537,
+      "9": -0.5133364160848444,
+      "10": 0.36509741282567487,
+      "11": 0.7677111003804433,
+      "12": 0.5010807145617961
+    }
+  },
+  "ch3": {
+    "nifty_bad_months": {
+      "months": 23,
+      "avg_asset_return_pct": -9.734551115106383,
+      "avg_hedge_return_pct": 2.292643936943939,
+      "hedge_positive_pct": 65.21739130434783,
+      "hedge_avg_all_months_pct": 1.202709972070843
+    },
+    "sp500_bad_months": {
+      "months": 23,
+      "avg_asset_return_pct": -8.197385155194175,
+      "avg_hedge_return_pct": 1.8222441049302656,
+      "hedge_positive_pct": 69.56521739130434,
+      "hedge_avg_all_months_pct": 0.8271585058034665
+    },
+    "events": [
+      {
+        "event": "Lehman Brothers collapse",
+        "date": "2008-09-15",
+        "scope": "global",
+        "gold_inr_20d_pct": 19.44,
+        "nifty_20d_pct": -22.43,
+        "gold_inr_60d_pct": 9.37,
+        "nifty_60d_pct": -34.16,
+        "gold_usd_20d_pct": 12.51
+      },
+      {
+        "event": "US credit rating downgrade",
+        "date": "2011-08-08",
+        "scope": "global",
+        "gold_inr_20d_pct": 16.54,
+        "nifty_20d_pct": -3.29,
+        "gold_inr_60d_pct": 14.11,
+        "nifty_60d_pct": 2.21,
+        "gold_usd_20d_pct": 13.64
+      },
+      {
+        "event": "Taper tantrum (rupee crisis)",
+        "date": "2013-05-22",
+        "scope": "india",
+        "gold_inr_20d_pct": 4.58,
+        "nifty_20d_pct": -4.91,
+        "gold_inr_60d_pct": 7.96,
+        "nifty_60d_pct": -6.08,
+        "gold_usd_20d_pct": -0.81
+      },
+      {
+        "event": "China devaluation crash",
+        "date": "2015-08-24",
+        "scope": "global",
+        "gold_inr_20d_pct": -0.86,
+        "nifty_20d_pct": -3.83,
+        "gold_inr_60d_pct": -5.7,
+        "nifty_60d_pct": -5.94,
+        "gold_usd_20d_pct": -1.85
+      },
+      {
+        "event": "Brexit vote",
+        "date": "2016-06-24",
+        "scope": "global",
+        "gold_inr_20d_pct": 5.09,
+        "nifty_20d_pct": 2.9,
+        "gold_inr_60d_pct": 2.66,
+        "nifty_60d_pct": 6.16,
+        "gold_usd_20d_pct": 5.49
+      },
+      {
+        "event": "Demonetisation (India)",
+        "date": "2016-11-09",
+        "scope": "india",
+        "gold_inr_20d_pct": -6.55,
+        "nifty_20d_pct": -4.69,
+        "gold_inr_60d_pct": -4.24,
+        "nifty_60d_pct": 2.02,
+        "gold_usd_20d_pct": -8.31
+      },
+      {
+        "event": "IL&FS / NBFC crisis (India)",
+        "date": "2018-10-05",
+        "scope": "india",
+        "gold_inr_20d_pct": 3.55,
+        "nifty_20d_pct": -2.06,
+        "gold_inr_60d_pct": 1.32,
+        "nifty_60d_pct": 2.46,
+        "gold_usd_20d_pct": 3.24
+      },
+      {
+        "event": "COVID-19 market crash",
+        "date": "2020-02-24",
+        "scope": "global",
+        "gold_inr_20d_pct": -5.95,
+        "nifty_20d_pct": -27.61,
+        "gold_inr_60d_pct": 10.72,
+        "nifty_60d_pct": -26.96,
+        "gold_usd_20d_pct": -9.77
+      },
+      {
+        "event": "Russia invades Ukraine",
+        "date": "2022-02-24",
+        "scope": "global",
+        "gold_inr_20d_pct": 3.42,
+        "nifty_20d_pct": 1.07,
+        "gold_inr_60d_pct": 0.51,
+        "nifty_60d_pct": -7.35,
+        "gold_usd_20d_pct": 1.41
+      },
+      {
+        "event": "SVB bank collapse",
+        "date": "2023-03-10",
+        "scope": "global",
+        "gold_inr_20d_pct": 10.44,
+        "nifty_20d_pct": 0.05,
+        "gold_inr_60d_pct": 7.77,
+        "nifty_60d_pct": 5.37,
+        "gold_usd_20d_pct": 10.45
+      },
+      {
+        "event": "Israel-Hamas war",
+        "date": "2023-10-09",
+        "scope": "global",
+        "gold_inr_20d_pct": 8.38,
+        "nifty_20d_pct": -2.15,
+        "gold_inr_60d_pct": 12.31,
+        "nifty_60d_pct": 10.63,
+        "gold_usd_20d_pct": 8.35
+      },
+      {
+        "event": "Yen carry-trade unwind",
+        "date": "2024-08-05",
+        "scope": "global",
+        "gold_inr_20d_pct": 2.53,
+        "nifty_20d_pct": 2.1,
+        "gold_inr_60d_pct": 12.06,
+        "nifty_60d_pct": -1.53,
+        "gold_usd_20d_pct": 2.34
+      },
+      {
+        "event": "US 'Liberation Day' tariffs",
+        "date": "2025-04-03",
+        "scope": "global",
+        "gold_inr_20d_pct": 4.29,
+        "nifty_20d_pct": 4.29,
+        "gold_inr_60d_pct": 6.23,
+        "nifty_60d_pct": 9.5,
+        "gold_usd_20d_pct": 4.83
+      }
+    ],
+    "events_gold_beat_nifty_20d": 11,
+    "events_count": 13,
+    "avg_event_path_day20": {
+      "gold_inr_10g_no_duty": 4.94246911272705,
+      "gold_usd": 3.208599395857859,
+      "nifty": -4.834435505012004
+    },
+    "avg_event_path_day60": {
+      "gold_inr_10g_no_duty": 5.77522192705502,
+      "gold_usd": 3.042086107709449,
+      "nifty": -3.359915136068267
+    },
+    "portfolio": {
+      "nifty_only": {
+        "final_value": 511505.85998750443,
+        "cagr_pct": 8.888874852400797,
+        "volatility_pct": 20.531548440528155,
+        "max_drawdown_pct": -55.11843003573142
+      },
+      "nifty_plus_gold": {
+        "final_value": 638706.6984626075,
+        "cagr_pct": 10.157920489397899,
+        "volatility_pct": 17.411018239256293,
+        "max_drawdown_pct": -46.647382045556476
+      },
+      "years": 19.166666666666668,
+      "start": "2007-10-31"
+    },
+    "monthly_corr_gold_inr_nifty": -0.09175210117311255
+  },
+  "ch4": {
+    "train_period": "2005-2021",
+    "gold_change_per_1pp_real_yield_pct": -28.24484761782866,
+    "r_squared_train": 0.7489385805739527,
+    "corr_weekly_pre_2022": -0.2876896795554239,
+    "corr_weekly_post_2021": -0.22162825533349806,
+    "latest_date": "2026-11-27",
+    "latest_gold_usd": 3688.199951171875,
+    "latest_model_gold_usd": 575.3672507264092,
+    "latest_gap_pct": 541.0166630991721,
+    "latest_real_yield": 2.79
+  },
+  "ch5": {
+    "months": 211,
+    "mae_pp": {
+      "Naive (same as this month)": 0.7784057142857143,
+      "Ridge regression": 0.8320557799877312,
+      "Gradient boosting": 0.9798831078171192
+    },
+    "best_model": "Naive (same as this month)",
+    "improvement_vs_naive_pct": 0.0,
+    "top_features": [
+      "Premium this month",
+      "Rupee move (1 month)",
+      "Wedding season"
+    ]
+  }
+}

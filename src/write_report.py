@@ -9,7 +9,7 @@ from datetime import date
 
 from common import ROOT, load_findings
 
-GITHUB_URL = "https://github.com/<your-username>/rupee-gold-story"
+GITHUB_URL = "https://github.com/bhaveshgandhi11/rupee-gold-story"
 
 
 def pct(x, d=1, sign=False):

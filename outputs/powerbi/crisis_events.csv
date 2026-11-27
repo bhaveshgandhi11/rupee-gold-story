@@ -1,0 +1,14 @@
+event,date,scope,gold_inr_20d_pct,nifty_20d_pct,gold_inr_60d_pct,nifty_60d_pct,gold_usd_20d_pct
+Lehman Brothers collapse,2008-09-15,global,19.44,-22.43,9.37,-34.16,12.51
+US credit rating downgrade,2011-08-08,global,16.54,-3.29,14.11,2.21,13.64
+Taper tantrum (rupee crisis),2013-05-22,india,4.58,-4.91,7.96,-6.08,-0.81
+China devaluation crash,2015-08-24,global,-0.86,-3.83,-5.7,-5.94,-1.85
+Brexit vote,2016-06-24,global,5.09,2.9,2.66,6.16,5.49
+Demonetisation (India),2016-11-09,india,-6.55,-4.69,-4.24,2.02,-8.31
+IL&FS / NBFC crisis (India),2018-10-05,india,3.55,-2.06,1.32,2.46,3.24
+COVID-19 market crash,2020-02-24,global,-5.95,-27.61,10.72,-26.96,-9.77
+Russia invades Ukraine,2022-02-24,global,3.42,1.07,0.51,-7.35,1.41
+SVB bank collapse,2023-03-10,global,10.44,0.05,7.77,5.37,10.45
+Israel-Hamas war,2023-10-09,global,8.38,-2.15,12.31,10.63,8.35
+Yen carry-trade unwind,2024-08-05,global,2.53,2.1,12.06,-1.53,2.34
+US 'Liberation Day' tariffs,2025-04-03,global,4.29,4.29,6.23,9.5,4.83

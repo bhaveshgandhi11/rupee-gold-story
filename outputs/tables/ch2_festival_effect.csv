@@ -1,0 +1,31 @@
+festival,year,premium_window_pct,premium_baseline_pct,uplift_pp
+Dhanteras,2012,0.121,-0.182,0.303
+Akshaya Tritiya,2012,-0.066,-0.321,0.255
+Dhanteras,2013,6.585,-0.045,6.63
+Akshaya Tritiya,2013,0.674,0.235,0.44
+Dhanteras,2014,0.099,0.396,-0.297
+Akshaya Tritiya,2014,7.065,2.756,4.309
+Dhanteras,2015,0.421,-1.843,2.263
+Akshaya Tritiya,2015,-0.639,-0.394,-0.246
+Dhanteras,2016,0.144,-0.68,0.824
+Akshaya Tritiya,2016,-1.393,-2.766,1.373
+Dhanteras,2017,-0.142,-0.922,0.781
+Akshaya Tritiya,2017,0.824,0.728,0.096
+Dhanteras,2018,-0.225,-0.587,0.362
+Akshaya Tritiya,2018,-0.275,-0.206,-0.069
+Dhanteras,2019,-0.597,-3.556,2.958
+Akshaya Tritiya,2019,0.063,-0.179,0.242
+Dhanteras,2020,0.285,-0.196,0.481
+Akshaya Tritiya,2020,1.772,-1.454,3.226
+Dhanteras,2021,0.506,0.712,-0.205
+Akshaya Tritiya,2021,-0.188,0.457,-0.645
+Dhanteras,2022,0.643,0.677,-0.033
+Akshaya Tritiya,2022,0.774,-1.263,2.038
+Dhanteras,2023,0.5,0.543,-0.043
+Akshaya Tritiya,2023,-0.505,-0.122,-0.383
+Dhanteras,2024,0.167,-0.045,0.212
+Akshaya Tritiya,2024,1.106,-0.267,1.373
+Dhanteras,2025,0.627,-0.595,1.222
+Akshaya Tritiya,2025,0.253,0.091,0.162
+Dhanteras,2026,0.578,-0.288,0.866
+Akshaya Tritiya,2026,-0.352,0.025,-0.377

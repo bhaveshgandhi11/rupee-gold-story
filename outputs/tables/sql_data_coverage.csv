@@ -1,0 +1,9 @@
+series,description,trading_days,first_date,last_date,min_close,max_close
+bitcoin,Bitcoin,4455,2014-09-17,2026-11-27,178.1,124752.53
+dxy,US Dollar Index,5517,2005-01-03,2026-11-27,71.33,114.11
+gold_usd,"Gold (COMEX futures, XAUUSD proxy)",5507,2005-01-03,2026-11-27,412.6,5318.4
+goldbees,Nippon India Gold BeES ETF,4410,2009-01-02,2026-11-27,0.34,146.53
+nifty,Nifty 50 index,4709,2007-09-17,2026-11-27,2524.2,26328.55
+real_yield_10y,US 10-year real yield (TIPS),5478,2005-01-03,2026-11-24,-1.19,3.15
+sp500,S&P 500 index,5510,2005-01-03,2026-11-25,676.53,7818.93
+usdinr,US dollar to Indian rupee,5680,2005-01-03,2026-11-27,39.04,96.88
