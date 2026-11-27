@@ -1,0 +1,12 @@
+effective_date,total_import_duty_pct,note
+2005-01-01,1.0,Flat duty (Rs 100-300 per 10g) - roughly 1% of value; approximation
+2012-01-17,2.0,Flat duty replaced by 2% value-based duty
+2012-03-17,4.0,Budget 2012 - raised to 4%
+2013-01-21,6.0,Raised to 6% (record current account deficit)
+2013-06-05,8.0,Raised to 8%
+2013-08-13,10.0,Raised to 10%
+2019-07-06,12.875,Budget 2019 - BCD 12.5% (+ surcharge)
+2021-02-02,10.75,Budget 2021 - cut to 10.75% (7.5% BCD + 2.5% AIDC + SWS)
+2022-07-01,15.0,Hiked to ~15% (12.5% BCD + 2.5% AIDC) amid weak rupee
+2024-07-24,6.0,Budget 2024 - cut to 6% (5% BCD + 1% AIDC); sharpest cut on record
+2026-05-13,15.0,Hiked to 15% (10% BCD + 5% AIDC) - steepest increase on record
